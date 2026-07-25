@@ -20,3 +20,13 @@ Update the `rev` of [pre-commit-hooks](https://github.com/pre-commit/pre-commit-
 uv run pre-commit install
 uv run pre-commit run --all-files
 ```
+
+### add ruff with lint rules and pre-commit hooks
+
+```shell
+uv add --dev ruff
+```
+
+Configure lint rules per the [rule selection](https://docs.astral.sh/ruff/linter/#rule-selection).
+
+Integrate with pre-commit per the [integrations](https://docs.astral.sh/ruff/tutorial/#integrations).
