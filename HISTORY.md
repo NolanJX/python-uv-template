@@ -1,5 +1,9 @@
 # HISTORY
 
+### add Python .gitignore
+
+From the [Python.gitignore](https://github.com/github/gitignore/blob/main/Python.gitignore) template in [github/gitignore](https://github.com/github/gitignore).
+
 ### initialize uv project
 
 ```shell
