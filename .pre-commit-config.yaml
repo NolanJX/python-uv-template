@@ -22,4 +22,4 @@ repos:
   rev: v0.0.63
   hooks:
     - id: ty
-      args: [ --isolated, --no-python-downloads, --no-cache ]
+      args: [ --isolated ]
