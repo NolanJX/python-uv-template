@@ -50,3 +50,11 @@ uv add --dev 'ruff>=0.17.6'
 ```
 
 Update the `rev` of [ruff-pre-commit](https://github.com/astral-sh/ruff-pre-commit) from `v0.16.0` to `v0.17.6`.
+
+### upgrade ty from 0.0.63 to 0.0.112
+
+```shell
+uv add --dev 'ty==0.0.112'
+```
+
+Update the `rev` of [ty-pre-commit](https://github.com/astral-sh/ty-pre-commit) from `v0.0.63` to `v0.0.112`.
